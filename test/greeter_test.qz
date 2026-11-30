@@ -1,11 +1,11 @@
 require "test"
 
 class GreeterTest < Test::Case
-  def test_hello -> Void
+  def test_hello
     assert_equal("Hello, Ann!", Greet::Greeter.new("Ann").hello)
   end
 
-  def test_bye -> Void
+  def test_bye
     assert_equal("Goodbye, Ann.", Greet::Greeter.new("Ann").bye)
   end
 end
